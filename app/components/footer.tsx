@@ -1,0 +1,11 @@
+import React from "react"
+
+export default function Footer() {
+    return (
+
+        
+        <footer className="flex h-14 items-center border-t border-zinc-300 bg-zinc-100 px-4 text-sm text-zinc-500 sm:px-6">
+          2026 my blog. All rights reserved.
+        </footer>
+    )
+}
